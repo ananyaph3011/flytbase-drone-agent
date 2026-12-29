@@ -1,0 +1,182 @@
+[
+  {
+    "frame_id": 1,
+    "timestamp": "00:01",
+    "zone": "main_gate",
+    "altitude_m": 22.5,
+    "lighting": "low",
+    "objects": ["person"],
+    "description": "A solitary person in dark outerwear stands beside the main gate intercom keypad at midnight under dim floodlighting."
+  },
+  {
+    "frame_id": 2,
+    "timestamp": "00:18",
+    "zone": "perimeter_north",
+    "altitude_m": 48.2,
+    "lighting": "low",
+    "objects": ["raccoon"],
+    "description": "High-altitude night pass over the north perimeter fence line; a small raccoon crosses the gravel service strip in low light."
+  },
+  {
+    "frame_id": 3,
+    "timestamp": "02:10",
+    "zone": "garage",
+    "altitude_m": 20.0,
+    "lighting": "low",
+    "objects": ["parked sedan"],
+    "description": "Routine overnight hover outside the garage apron showing a single parked silver sedan with no interior lights or movement."
+  },
+  {
+    "frame_id": 4,
+    "timestamp": "04:35",
+    "zone": "loading_bay",
+    "altitude_m": 18.5,
+    "lighting": "low",
+    "objects": ["wooden pallets"],
+    "description": "Pre-dawn scan of the loading bay dock; neatly stacked wooden pallets sit undisturbed beside the closed roll-up door."
+  },
+  {
+    "frame_id": 5,
+    "timestamp": "06:45",
+    "zone": "perimeter_north",
+    "altitude_m": 45.5,
+    "lighting": "day",
+    "objects": ["deer"],
+    "description": "Early morning high-altitude sweep along the north perimeter clearing where a deer grazes outside the chain-link fence."
+  },
+  {
+    "frame_id": 6,
+    "timestamp": "07:30",
+    "zone": "loading_bay",
+    "altitude_m": 24.0,
+    "lighting": "day",
+    "objects": ["delivery van"],
+    "description": "A white commercial delivery van backs into loading bay slot 2 in clear morning daylight for scheduled freight drop-off."
+  },
+  {
+    "frame_id": 7,
+    "timestamp": "08:12",
+    "zone": "main_gate",
+    "altitude_m": 19.5,
+    "lighting": "day",
+    "objects": ["blue Ford F150"],
+    "description": "A blue Ford F150 pickup truck enters through the main gate during the morning arrival window and proceeds down the driveway."
+  },
+  {
+    "frame_id": 8,
+    "timestamp": "09:05",
+    "zone": "perimeter_north",
+    "altitude_m": 25.0,
+    "lighting": "day",
+    "objects": ["utility cart"],
+    "description": "A groundskeeping utility cart travels slowly along the north perimeter path carrying trimmed branches in bright daylight."
+  },
+  {
+    "frame_id": 9,
+    "timestamp": "10:15",
+    "zone": "garage",
+    "altitude_m": 22.0,
+    "lighting": "day",
+    "objects": ["silver SUV"],
+    "description": "A silver SUV is parked cleanly inside the open garage bay with steady daytime visibility and no unauthorized activity."
+  },
+  {
+    "frame_id": 10,
+    "timestamp": "11:20",
+    "zone": "loading_bay",
+    "altitude_m": 28.5,
+    "lighting": "day",
+    "objects": ["forklift"],
+    "description": "An orange warehouse forklift maneuvers across the loading bay apron transferring shrink-wrapped crates before midday."
+  },
+  {
+    "frame_id": 11,
+    "timestamp": "12:00",
+    "zone": "main_gate",
+    "altitude_m": 18.0,
+    "lighting": "day",
+    "objects": ["blue Ford F150"],
+    "description": "The same blue Ford F150 pickup truck enters the main gate a second time at noon, pausing briefly before entering the property."
+  },
+  {
+    "frame_id": 12,
+    "timestamp": "13:30",
+    "zone": "perimeter_north",
+    "altitude_m": 52.0,
+    "lighting": "day",
+    "objects": ["bicycle"],
+    "description": "High-altitude midday patrol over the north perimeter footpath showing a parked bicycle leaning against the outer boundary post."
+  },
+  {
+    "frame_id": 13,
+    "timestamp": "15:10",
+    "zone": "loading_bay",
+    "altitude_m": 21.0,
+    "lighting": "day",
+    "objects": ["cardboard boxes"],
+    "description": "Afternoon check of the loading bay platform showing a neat stack of sealed cardboard boxes awaiting pickup."
+  },
+  {
+    "frame_id": 14,
+    "timestamp": "17:45",
+    "zone": "garage",
+    "altitude_m": 23.5,
+    "lighting": "dusk",
+    "objects": ["red hatchback"],
+    "description": "At dusk, a red hatchback reverses out of the garage driveway under fading orange sky light with headlights switched on."
+  },
+  {
+    "frame_id": 15,
+    "timestamp": "19:20",
+    "zone": "perimeter_north",
+    "altitude_m": 30.0,
+    "lighting": "dusk",
+    "objects": ["stray dog"],
+    "description": "Twilight patrol along the north perimeter captures a stray dog trotting parallel to the exterior hedge line."
+  },
+  {
+    "frame_id": 16,
+    "timestamp": "21:15",
+    "zone": "loading_bay",
+    "altitude_m": 26.0,
+    "lighting": "low",
+    "objects": ["cargo trailer"],
+    "description": "Nighttime scan of the quiet loading bay shows an unlit cargo trailer parked flush against dock door 1."
+  },
+  {
+    "frame_id": 17,
+    "timestamp": "23:40",
+    "zone": "main_gate",
+    "altitude_m": 19.0,
+    "lighting": "low",
+    "objects": ["person"],
+    "description": "A person arrives on foot and lingers outside the locked main gate fence under low nighttime illumination."
+  },
+  {
+    "frame_id": 18,
+    "timestamp": "23:42",
+    "zone": "main_gate",
+    "altitude_m": 18.5,
+    "lighting": "low",
+    "objects": ["person"],
+    "description": "The person remains stationary near the main gate entry keypad, pacing slowly along the barrier in low light."
+  },
+  {
+    "frame_id": 19,
+    "timestamp": "23:44",
+    "zone": "main_gate",
+    "altitude_m": 20.5,
+    "lighting": "low",
+    "objects": ["person"],
+    "description": "The same person continues loitering beside the main gate post for a third consecutive patrol frame at night."
+  },
+  {
+    "frame_id": 20,
+    "timestamp": "23:45",
+    "zone": "main_gate",
+    "altitude_m": 42.5,
+    "lighting": "low",
+    "objects": ["person"],
+    "description": "As the drone climbs above 40 meters, the person is still visible loitering near the main gate entrance in low-light conditions."
+  }
+]
